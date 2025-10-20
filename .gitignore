@@ -1,0 +1,28 @@
+# === INTELLIJ IDEA ===
+.idea/
+out/
+
+# === ECLIPSE ===
+.project
+.classpath
+.settings/
+bin/
+.buildpath
+
+# === VS CODE ===
+.vscode/
+
+# === SISTEMAS OPERACIONAIS ===
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
